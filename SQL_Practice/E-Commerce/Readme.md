@@ -1356,4 +1356,3 @@ HAVING COUNT(CASE WHEN MONTH(order_date) = 10
 
 ---
 
-*Note: Q41 was completed with substantial assistance. Some earlier queries have been reconstructed from the available practice history rather than copied verbatim.*
